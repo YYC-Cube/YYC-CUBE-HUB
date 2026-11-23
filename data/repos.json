@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-16T11:45:54Z",
-  "previousGeneratedAt": "2026-11-09T11:50:43Z",
+  "generatedAt": "2026-11-23T13:16:03Z",
+  "previousGeneratedAt": "2026-11-16T11:45:54Z",
   "orgs": [
     "YYC-Cube",
     "YanYuCloudCube"
   ],
-  "total": 123,
+  "total": 124,
   "byOrg": {
-    "YYC-Cube": 117,
+    "YYC-Cube": 118,
     "YanYuCloudCube": 6
   },
   "repos": [
@@ -83,7 +83,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-11T04:50:31Z",
-      "pushedAt": "2026-11-10T16:59:59Z",
+      "pushedAt": "2026-11-16T11:45:55Z",
       "updatedAt": "2026-11-10T16:46:16Z",
       "defaultBranch": "main",
       "pages": {
@@ -105,7 +105,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-10T10:46:20Z",
-      "pushedAt": "2026-11-09T13:26:29Z",
+      "pushedAt": "2026-11-17T08:55:46Z",
       "updatedAt": "2026-11-01T22:10:48Z",
       "defaultBranch": "main",
       "pages": {
@@ -124,7 +124,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-06-02T22:21:44Z",
-      "pushedAt": "2026-11-13T09:34:42Z",
+      "pushedAt": "2026-11-22T17:43:50Z",
       "updatedAt": "2026-11-12T04:26:34Z",
       "defaultBranch": "main",
       "pages": {
@@ -146,8 +146,8 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-20T20:15:20Z",
-      "pushedAt": "2026-11-10T21:58:51Z",
-      "updatedAt": "2026-11-11T00:48:09Z",
+      "pushedAt": "2026-11-20T02:41:00Z",
+      "updatedAt": "2026-11-20T01:56:25Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": true,
@@ -187,7 +187,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-24T06:00:18Z",
-      "pushedAt": "2026-11-13T14:26:14Z",
+      "pushedAt": "2026-11-21T14:49:14Z",
       "updatedAt": "2026-10-29T11:32:11Z",
       "defaultBranch": "main",
       "pages": {
@@ -275,8 +275,8 @@
       "archived": false,
       "private": false,
       "createdAt": "2025-10-25T21:54:20Z",
-      "pushedAt": "2026-10-29T15:46:28Z",
-      "updatedAt": "2026-10-29T15:46:33Z",
+      "pushedAt": "2026-11-23T01:17:37Z",
+      "updatedAt": "2026-11-19T19:43:57Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": true,
@@ -394,6 +394,28 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-AI-Family-Agent-HUB",
+      "fullName": "YYC-Cube/YYC3-AI-Family-Agent-HUB",
+      "description": "**YYC3 AI Family Agent HUB**以\"五维\"驱动\"五高五标五化\"核心矩阵，构建企业级智能化落地蓝图；亦师，亦友，亦伯乐。 它非冰冷之工具，乃有温度之伙伴，亦能发掘我们潜能之伯乐。 此法典，非为束缚； 乃为解放——将人从重复中解放， 将AI 拟人为本呵护同行，让智慧在创造中升华。 我们构建的不是一个开发环境，而是一个有生命、会思考、共成长的AI Family。 致敬 GLM——自 GLM3-6B 启蒙始，谱系相承，薪火同行。❤️",
+      "url": "https://github.com/YYC-Cube/YYC3-AI-Family-Agent-HUB",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-11-17T08:09:25Z",
+      "pushedAt": "2026-11-23T03:51:38Z",
+      "updatedAt": "2026-11-17T10:27:58Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": true,
+        "status": null,
+        "url": "https://matrix.yyc3.vip/",
+        "cname": "matrix.yyc3.vip"
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-AI-Family-Agents",
       "fullName": "YYC-Cube/YYC3-AI-Family-Agents",
       "description": "**YYC³ AI-FAmily-Agent** 是「YanYuCloudCube」家族旗下的一套多智能体协作系统。它以 **8 位各具人格的 AI 家人**为核心，围绕 **治理中枢（Governance Hub）** 统一调度，依托本地 **vLLM + 向量记忆** 推理底座，实现 **五高（高可用 / 高性能 / 高安全 / 高扩展 / 高智能）** 架构。",
@@ -404,7 +426,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-22T22:41:07Z",
-      "pushedAt": "2026-11-15T18:10:28Z",
+      "pushedAt": "2026-11-22T23:50:43Z",
       "updatedAt": "2026-11-10T17:09:29Z",
       "defaultBranch": "main",
       "pages": {
@@ -486,11 +508,11 @@
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "archived": false,
+      "archived": true,
       "private": false,
       "createdAt": "2026-08-18T12:17:10Z",
-      "pushedAt": "2026-10-29T15:46:49Z",
-      "updatedAt": "2026-10-29T15:46:54Z",
+      "pushedAt": "2026-11-19T19:06:21Z",
+      "updatedAt": "2026-11-19T19:06:31Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": true,
@@ -508,11 +530,11 @@
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "archived": false,
+      "archived": true,
       "private": false,
       "createdAt": "2026-10-29T15:42:20Z",
-      "pushedAt": "2026-10-30T13:00:20Z",
-      "updatedAt": "2026-10-30T13:00:26Z",
+      "pushedAt": "2026-11-19T19:07:13Z",
+      "updatedAt": "2026-11-19T19:07:14Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": false
@@ -654,7 +676,7 @@
       "org": "YYC-Cube",
       "name": "YYC3-Baby-MoYu",
       "fullName": "YYC-Cube/YYC3-Baby-MoYu",
-      "description": "**YYC3-Baby** AI-Growth-Companion 系统是一个现代化的、可扩展的AI服务平台，采用微服务架构和容器化部署，专为0-3岁儿童成长守护场景设计。系统集成了先进的AI技术，提供智能化的成长记录、教育指导、情感陪伴和个性化推荐服务。",
+      "description": "YYC³ AI小语智能成长守护系统 — 0-3 岁婴幼儿智能陪伴与成长守护平台（唯一现役主线 SSOT）。Next.js 16 单进程 · SQLite/PostgreSQL 双驱动 · AI 三通道诚实降级 · JWT+限流 · Prometheus 可观测 · WCAG 2.2 AA · MIT 开源",
       "url": "https://github.com/YYC-Cube/YYC3-Baby-MoYu",
       "stars": 0,
       "forks": 0,
@@ -662,8 +684,8 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-08-18T15:58:32Z",
-      "pushedAt": "2026-11-15T20:09:56Z",
-      "updatedAt": "2026-11-07T00:15:10Z",
+      "pushedAt": "2026-11-22T20:33:39Z",
+      "updatedAt": "2026-11-19T19:40:09Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": true,
@@ -728,7 +750,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-04T13:32:12Z",
-      "pushedAt": "2026-11-14T00:03:17Z",
+      "pushedAt": "2026-11-20T22:35:34Z",
       "updatedAt": "2026-10-29T21:33:41Z",
       "defaultBranch": "main",
       "pages": {
@@ -844,28 +866,6 @@
     },
     {
       "org": "YYC-Cube",
-      "name": "YYC3-Cloud-Matrix",
-      "fullName": "YYC-Cube/YYC3-Cloud-Matrix",
-      "description": "YYC³ CloudPivot Intelli-Matrix 是一款 AI 原生 · 本地闭环 · 多端推理矩阵数据看盘系统，以「五维驱动五高五标五化」为核心思想，将 8 大独立业务模块、8 位 AI Family 角色、多模型推理引擎与多端交付能力融为一体。",
-      "url": "https://github.com/YYC-Cube/YYC3-Cloud-Matrix",
-      "stars": 0,
-      "forks": 0,
-      "language": "TypeScript",
-      "archived": false,
-      "private": false,
-      "createdAt": "2026-08-19T20:20:58Z",
-      "pushedAt": "2026-11-16T06:09:54Z",
-      "updatedAt": "2026-11-11T22:10:27Z",
-      "defaultBranch": "main",
-      "pages": {
-        "enabled": true,
-        "status": null,
-        "url": "https://matrix.yyc3.vip/",
-        "cname": "matrix.yyc3.vip"
-      }
-    },
-    {
-      "org": "YYC-Cube",
       "name": "YYC3-CloudPivot-Intelli-Matrix",
       "fullName": "YYC-Cube/YYC3-CloudPivot-Intelli-Matrix",
       "description": "**YYC³ CloudPivot Intelli-Matrix (CP-IM)** 是一个基于 **React 19 + TypeScript 5.9** 的现代化智能监控与运维平台，专为 AI 研发与运维团队设计。采用赛博朋克视觉体系，集成实时数据监控、AI 智能辅助、多端适配（Web / Electron Desktop / PWA）等核心能力。",
@@ -898,11 +898,33 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-24T06:17:03Z",
-      "pushedAt": "2026-10-29T15:47:49Z",
+      "pushedAt": "2026-11-22T23:50:47Z",
       "updatedAt": "2026-10-29T15:47:54Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-CloudPivot-Matrix-Ops",
+      "fullName": "YYC-Cube/YYC3-CloudPivot-Matrix-Ops",
+      "description": "YYC³ CloudPivot Intelli-Matrix 是一款 AI 原生 · 本地闭环 · 多端推理矩阵数据看盘系统，以「五维驱动五高五标五化」为核心思想，将 8 大独立业务模块、8 位 AI Family 角色、多模型推理引擎与多端交付能力融为一体。",
+      "url": "https://github.com/YYC-Cube/YYC3-CloudPivot-Matrix-Ops",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-08-19T20:20:58Z",
+      "pushedAt": "2026-11-17T14:42:13Z",
+      "updatedAt": "2026-11-17T00:13:52Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": true,
+        "status": null,
+        "url": "http://ops.yyc3.vip/",
+        "cname": "ops.yyc3.vip"
       }
     },
     {
@@ -917,7 +939,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-05-23T17:06:04Z",
-      "pushedAt": "2026-11-02T01:53:58Z",
+      "pushedAt": "2026-11-17T05:17:07Z",
       "updatedAt": "2026-11-02T01:54:01Z",
       "defaultBranch": "main",
       "pages": {
@@ -1056,7 +1078,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-06-04T13:12:27Z",
-      "pushedAt": "2026-10-29T15:48:02Z",
+      "pushedAt": "2026-11-18T02:02:18Z",
       "updatedAt": "2026-10-29T15:48:06Z",
       "defaultBranch": "main",
       "pages": {
@@ -1078,7 +1100,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2025-10-25T20:57:28Z",
-      "pushedAt": "2026-11-10T16:19:40Z",
+      "pushedAt": "2026-11-22T19:10:06Z",
       "updatedAt": "2026-11-10T16:19:47Z",
       "defaultBranch": "main",
       "pages": {
@@ -1144,7 +1166,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-29T15:42:08Z",
-      "pushedAt": "2026-10-29T16:07:39Z",
+      "pushedAt": "2026-11-22T17:51:20Z",
       "updatedAt": "2026-10-29T15:48:23Z",
       "defaultBranch": "main",
       "pages": {
@@ -1163,7 +1185,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-15T00:14:33Z",
-      "pushedAt": "2026-11-16T04:36:11Z",
+      "pushedAt": "2026-11-18T16:15:55Z",
       "updatedAt": "2026-11-08T11:57:40Z",
       "defaultBranch": "main",
       "pages": {
@@ -1182,7 +1204,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-08T19:36:38Z",
-      "pushedAt": "2026-11-08T21:56:11Z",
+      "pushedAt": "2026-11-16T23:08:55Z",
       "updatedAt": "2026-11-08T21:56:13Z",
       "defaultBranch": "main",
       "pages": {
@@ -1204,7 +1226,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-15T17:37:47Z",
-      "pushedAt": "2026-10-29T15:48:23Z",
+      "pushedAt": "2026-11-21T14:53:10Z",
       "updatedAt": "2026-10-29T15:48:27Z",
       "defaultBranch": "main",
       "pages": {
@@ -1226,7 +1248,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-02T13:45:27Z",
-      "pushedAt": "2026-11-03T07:55:37Z",
+      "pushedAt": "2026-11-22T17:39:36Z",
       "updatedAt": "2026-10-29T11:33:14Z",
       "defaultBranch": "main",
       "pages": {
@@ -1292,7 +1314,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2025-10-25T05:35:07Z",
-      "pushedAt": "2026-10-17T11:26:54Z",
+      "pushedAt": "2026-11-18T02:56:15Z",
       "updatedAt": "2026-10-29T11:33:32Z",
       "defaultBranch": "main",
       "pages": {
@@ -1333,8 +1355,8 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-29T15:28:48Z",
-      "pushedAt": "2026-11-15T21:37:30Z",
-      "updatedAt": "2026-11-06T21:20:13Z",
+      "pushedAt": "2026-11-22T19:31:10Z",
+      "updatedAt": "2026-11-17T10:02:14Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": false
@@ -1352,7 +1374,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-08-19T20:14:40Z",
-      "pushedAt": "2026-11-16T01:30:53Z",
+      "pushedAt": "2026-11-23T01:24:30Z",
       "updatedAt": "2026-10-29T11:31:52Z",
       "defaultBranch": "main",
       "pages": {
@@ -1374,7 +1396,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-12T03:18:06Z",
-      "pushedAt": "2026-10-29T21:37:27Z",
+      "pushedAt": "2026-11-23T00:06:13Z",
       "updatedAt": "2026-10-29T21:37:31Z",
       "defaultBranch": "main",
       "pages": {
@@ -1396,7 +1418,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-05-27T01:25:18Z",
-      "pushedAt": "2026-11-09T01:10:00Z",
+      "pushedAt": "2026-11-21T01:58:42Z",
       "updatedAt": "2026-10-29T21:35:45Z",
       "defaultBranch": "main",
       "pages": {
@@ -1459,11 +1481,11 @@
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "archived": false,
+      "archived": true,
       "private": false,
       "createdAt": "2025-12-28T02:49:35Z",
-      "pushedAt": "2026-10-29T21:39:59Z",
-      "updatedAt": "2026-10-29T21:40:04Z",
+      "pushedAt": "2026-11-19T19:07:26Z",
+      "updatedAt": "2026-11-19T19:07:28Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": false
@@ -1473,7 +1495,7 @@
       "org": "YYC-Cube",
       "name": "YYC3-HaiLan-Pro",
       "fullName": "YYC-Cube/YYC3-HaiLan-Pro",
-      "description": "HaiLan Adult products (海蓝) 是新一代高端、私密、智能的情趣健康生活管理平台。项目基于「五高五标五化」理念，通过 PWA 技术结合 AI 智能辅助与物联网，为用户提供从生理健康到心理愉悦的全方位解决方案。",
+      "description": "海蓝 (HaiLan) · 私密健康管理 PWA · React 18.2 + Vite 6 + TypeScript + Tailwind 4 · 隐私优先架构",
       "url": "https://github.com/YYC-Cube/YYC3-HaiLan-Pro",
       "stars": 0,
       "forks": 0,
@@ -1481,11 +1503,14 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-01-28T10:01:05Z",
-      "pushedAt": "2026-10-18T02:02:34Z",
-      "updatedAt": "2026-10-29T11:33:27Z",
+      "pushedAt": "2026-11-19T19:02:04Z",
+      "updatedAt": "2026-11-19T17:07:35Z",
       "defaultBranch": "main",
       "pages": {
-        "enabled": false
+        "enabled": true,
+        "status": null,
+        "url": "https://hailan.yyc3.top/",
+        "cname": "hailan.yyc3.top"
       }
     },
     {
@@ -1500,7 +1525,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-22T22:27:07Z",
-      "pushedAt": "2026-11-16T04:34:11Z",
+      "pushedAt": "2026-11-23T04:35:17Z",
       "updatedAt": "2026-11-11T08:17:50Z",
       "defaultBranch": "main",
       "pages": {
@@ -1566,8 +1591,8 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-26T12:45:46Z",
-      "pushedAt": "2026-11-15T12:47:01Z",
-      "updatedAt": "2026-10-29T21:35:28Z",
+      "pushedAt": "2026-11-22T17:52:35Z",
+      "updatedAt": "2026-11-20T01:06:01Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": true,
@@ -1610,7 +1635,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-17T06:13:54Z",
-      "pushedAt": "2026-11-01T10:54:57Z",
+      "pushedAt": "2026-11-22T17:43:27Z",
       "updatedAt": "2026-10-29T11:33:11Z",
       "defaultBranch": "main",
       "pages": {
@@ -1632,7 +1657,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-23T13:59:13Z",
-      "pushedAt": "2026-11-10T02:37:32Z",
+      "pushedAt": "2026-11-22T17:52:02Z",
       "updatedAt": "2026-11-10T02:37:37Z",
       "defaultBranch": "main",
       "pages": {
@@ -1673,7 +1698,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-01-01T21:16:34Z",
-      "pushedAt": "2026-10-29T21:41:05Z",
+      "pushedAt": "2026-11-23T00:01:30Z",
       "updatedAt": "2026-10-29T21:41:09Z",
       "defaultBranch": "main",
       "pages": {
@@ -1695,7 +1720,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-31T21:18:57Z",
-      "pushedAt": "2026-11-16T04:39:16Z",
+      "pushedAt": "2026-11-18T16:16:36Z",
       "updatedAt": "2026-11-08T11:57:56Z",
       "defaultBranch": "main",
       "pages": {
@@ -1739,7 +1764,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2025-10-26T20:49:37Z",
-      "pushedAt": "2026-10-30T12:58:28Z",
+      "pushedAt": "2026-11-21T09:56:42Z",
       "updatedAt": "2026-10-30T12:58:24Z",
       "defaultBranch": "main",
       "pages": {
@@ -1780,7 +1805,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-15T07:43:54Z",
-      "pushedAt": "2026-10-22T21:44:05Z",
+      "pushedAt": "2026-11-16T22:06:18Z",
       "updatedAt": "2026-10-29T11:32:48Z",
       "defaultBranch": "main",
       "pages": {
@@ -1802,7 +1827,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-11T21:04:45Z",
-      "pushedAt": "2026-10-30T11:48:47Z",
+      "pushedAt": "2026-11-17T20:16:21Z",
       "updatedAt": "2026-10-30T11:48:49Z",
       "defaultBranch": "main",
       "pages": {
@@ -1887,7 +1912,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-08T21:49:20Z",
-      "pushedAt": "2026-11-15T18:16:08Z",
+      "pushedAt": "2026-11-19T18:01:13Z",
       "updatedAt": "2026-11-09T21:03:04Z",
       "defaultBranch": "main",
       "pages": {
@@ -1994,7 +2019,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-06-04T19:24:38Z",
-      "pushedAt": "2026-10-25T19:40:44Z",
+      "pushedAt": "2026-11-21T14:55:25Z",
       "updatedAt": "2026-10-29T11:32:00Z",
       "defaultBranch": "main",
       "pages": {
@@ -2060,7 +2085,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-05-05T18:15:46Z",
-      "pushedAt": "2026-11-08T18:06:39Z",
+      "pushedAt": "2026-11-22T18:10:16Z",
       "updatedAt": "2026-10-29T11:32:06Z",
       "defaultBranch": "main",
       "pages": {
@@ -2126,7 +2151,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-05T01:22:51Z",
-      "pushedAt": "2026-11-05T01:32:03Z",
+      "pushedAt": "2026-11-21T14:50:22Z",
       "updatedAt": "2026-11-05T01:26:14Z",
       "defaultBranch": "main",
       "pages": {
@@ -2148,7 +2173,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-29T11:22:46Z",
-      "pushedAt": "2026-11-15T22:17:10Z",
+      "pushedAt": "2026-11-19T00:55:38Z",
       "updatedAt": "2026-11-12T06:59:53Z",
       "defaultBranch": "main",
       "pages": {
@@ -2280,7 +2305,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2025-10-25T16:09:38Z",
-      "pushedAt": "2026-10-16T16:36:02Z",
+      "pushedAt": "2026-11-19T03:06:11Z",
       "updatedAt": "2026-10-29T11:34:05Z",
       "defaultBranch": "main",
       "pages": {
@@ -2403,7 +2428,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2025-10-25T05:25:24Z",
-      "pushedAt": "2026-10-04T16:20:46Z",
+      "pushedAt": "2026-11-20T14:10:35Z",
       "updatedAt": "2026-10-29T11:34:48Z",
       "defaultBranch": "main",
       "pages": {
