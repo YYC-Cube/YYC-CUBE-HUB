@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-23T13:16:03Z",
-  "previousGeneratedAt": "2026-11-16T11:45:54Z",
+  "generatedAt": "2026-11-30T14:00:39Z",
+  "previousGeneratedAt": "2026-11-23T13:16:03Z",
   "orgs": [
     "YYC-Cube",
     "YanYuCloudCube"
   ],
-  "total": 124,
+  "total": 125,
   "byOrg": {
-    "YYC-Cube": 118,
+    "YYC-Cube": 119,
     "YanYuCloudCube": 6
   },
   "repos": [
@@ -83,7 +83,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-11T04:50:31Z",
-      "pushedAt": "2026-11-16T11:45:55Z",
+      "pushedAt": "2026-11-23T13:16:04Z",
       "updatedAt": "2026-11-10T16:46:16Z",
       "defaultBranch": "main",
       "pages": {
@@ -105,7 +105,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-10T10:46:20Z",
-      "pushedAt": "2026-11-17T08:55:46Z",
+      "pushedAt": "2026-11-30T13:25:58Z",
       "updatedAt": "2026-11-01T22:10:48Z",
       "defaultBranch": "main",
       "pages": {
@@ -124,7 +124,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-06-02T22:21:44Z",
-      "pushedAt": "2026-11-22T17:43:50Z",
+      "pushedAt": "2026-11-28T13:04:32Z",
       "updatedAt": "2026-11-12T04:26:34Z",
       "defaultBranch": "main",
       "pages": {
@@ -146,7 +146,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-20T20:15:20Z",
-      "pushedAt": "2026-11-20T02:41:00Z",
+      "pushedAt": "2026-11-26T21:02:16Z",
       "updatedAt": "2026-11-20T01:56:25Z",
       "defaultBranch": "main",
       "pages": {
@@ -168,7 +168,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-10T20:08:51Z",
-      "pushedAt": "2026-10-29T21:04:46Z",
+      "pushedAt": "2026-11-29T23:14:11Z",
       "updatedAt": "2026-10-29T21:04:50Z",
       "defaultBranch": "main",
       "pages": {
@@ -187,7 +187,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-24T06:00:18Z",
-      "pushedAt": "2026-11-21T14:49:14Z",
+      "pushedAt": "2026-11-30T07:57:40Z",
       "updatedAt": "2026-10-29T11:32:11Z",
       "defaultBranch": "main",
       "pages": {
@@ -231,7 +231,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-05-23T06:29:12Z",
-      "pushedAt": "2026-10-29T21:37:39Z",
+      "pushedAt": "2026-11-26T21:02:18Z",
       "updatedAt": "2026-10-29T21:37:43Z",
       "defaultBranch": "main",
       "pages": {
@@ -270,12 +270,12 @@
       "description": "YYC³ AI Intelligent Calling 是一个企业级智能外呼系统，基于先进的人工智能技术和现代化的技术栈构建。系统采用 Next.js 15 全栈框架，集成 Zhipu AI（智谱AI）大模型，为教育机构、企业客服、医疗健康等行业提供高效、智能、安全的自动化呼叫解决方案。",
       "url": "https://github.com/YYC-Cube/YYC3-AI-Call",
       "stars": 2,
-      "forks": 2,
+      "forks": 3,
       "language": "TypeScript",
       "archived": false,
       "private": false,
       "createdAt": "2025-10-25T21:54:20Z",
-      "pushedAt": "2026-11-23T01:17:37Z",
+      "pushedAt": "2026-11-30T13:45:18Z",
       "updatedAt": "2026-11-19T19:43:57Z",
       "defaultBranch": "main",
       "pages": {
@@ -404,7 +404,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-17T08:09:25Z",
-      "pushedAt": "2026-11-23T03:51:38Z",
+      "pushedAt": "2026-11-28T17:51:37Z",
       "updatedAt": "2026-11-17T10:27:58Z",
       "defaultBranch": "main",
       "pages": {
@@ -426,7 +426,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-22T22:41:07Z",
-      "pushedAt": "2026-11-22T23:50:43Z",
+      "pushedAt": "2026-11-26T02:45:09Z",
       "updatedAt": "2026-11-10T17:09:29Z",
       "defaultBranch": "main",
       "pages": {
@@ -640,7 +640,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-05-27T01:37:53Z",
-      "pushedAt": "2026-10-29T15:47:07Z",
+      "pushedAt": "2026-11-26T22:12:26Z",
       "updatedAt": "2026-10-29T15:47:12Z",
       "defaultBranch": "main",
       "pages": {
@@ -750,7 +750,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-04T13:32:12Z",
-      "pushedAt": "2026-11-20T22:35:34Z",
+      "pushedAt": "2026-11-26T21:17:24Z",
       "updatedAt": "2026-10-29T21:33:41Z",
       "defaultBranch": "main",
       "pages": {
@@ -835,7 +835,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-12T02:28:31Z",
-      "pushedAt": "2026-11-15T22:05:35Z",
+      "pushedAt": "2026-11-29T15:53:44Z",
       "updatedAt": "2026-11-04T17:55:52Z",
       "defaultBranch": "main",
       "pages": {
@@ -854,7 +854,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-03-26T10:52:40Z",
-      "pushedAt": "2026-11-13T09:37:39Z",
+      "pushedAt": "2026-11-23T21:15:04Z",
       "updatedAt": "2026-10-29T11:31:45Z",
       "defaultBranch": "main",
       "pages": {
@@ -876,7 +876,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-26T14:36:27Z",
-      "pushedAt": "2026-11-09T00:28:19Z",
+      "pushedAt": "2026-11-30T00:30:49Z",
       "updatedAt": "2026-10-29T11:31:57Z",
       "defaultBranch": "main",
       "pages": {
@@ -898,7 +898,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-24T06:17:03Z",
-      "pushedAt": "2026-11-22T23:50:47Z",
+      "pushedAt": "2026-11-28T13:05:09Z",
       "updatedAt": "2026-10-29T15:47:54Z",
       "defaultBranch": "main",
       "pages": {
@@ -917,7 +917,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-08-19T20:20:58Z",
-      "pushedAt": "2026-11-17T14:42:13Z",
+      "pushedAt": "2026-11-30T06:16:00Z",
       "updatedAt": "2026-11-17T00:13:52Z",
       "defaultBranch": "main",
       "pages": {
@@ -1059,7 +1059,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-02T19:17:48Z",
-      "pushedAt": "2026-11-08T18:53:18Z",
+      "pushedAt": "2026-11-29T10:26:05Z",
       "updatedAt": "2026-11-08T18:53:20Z",
       "defaultBranch": "main",
       "pages": {
@@ -1100,7 +1100,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2025-10-25T20:57:28Z",
-      "pushedAt": "2026-11-22T19:10:06Z",
+      "pushedAt": "2026-11-29T19:08:59Z",
       "updatedAt": "2026-11-10T16:19:47Z",
       "defaultBranch": "main",
       "pages": {
@@ -1166,7 +1166,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-29T15:42:08Z",
-      "pushedAt": "2026-11-22T17:51:20Z",
+      "pushedAt": "2026-11-28T14:00:50Z",
       "updatedAt": "2026-10-29T15:48:23Z",
       "defaultBranch": "main",
       "pages": {
@@ -1185,7 +1185,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-15T00:14:33Z",
-      "pushedAt": "2026-11-18T16:15:55Z",
+      "pushedAt": "2026-11-30T01:54:55Z",
       "updatedAt": "2026-11-08T11:57:40Z",
       "defaultBranch": "main",
       "pages": {
@@ -1204,7 +1204,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-08T19:36:38Z",
-      "pushedAt": "2026-11-16T23:08:55Z",
+      "pushedAt": "2026-11-23T23:08:50Z",
       "updatedAt": "2026-11-08T21:56:13Z",
       "defaultBranch": "main",
       "pages": {
@@ -1314,7 +1314,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2025-10-25T05:35:07Z",
-      "pushedAt": "2026-11-18T02:56:15Z",
+      "pushedAt": "2026-11-23T13:58:32Z",
       "updatedAt": "2026-10-29T11:33:32Z",
       "defaultBranch": "main",
       "pages": {
@@ -1349,14 +1349,14 @@
       "fullName": "YYC-Cube/YYC3-Family-AI-Agents",
       "description": "YYC³ AI Family：1+8 拟人化协同智能体系统（元启·天枢总指挥 + 7 位家人），企业级治理中枢（审计/预算/熔断/协同/图谱/分层记忆）+ 护栏管线/MCP/A2A/SSE 流式/持久化执行/评估基线 + 生产部署体系。",
       "url": "https://github.com/YYC-Cube/YYC3-Family-AI-Agents",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "language": "Python",
       "archived": false,
       "private": false,
       "createdAt": "2026-10-29T15:28:48Z",
-      "pushedAt": "2026-11-22T19:31:10Z",
-      "updatedAt": "2026-11-17T10:02:14Z",
+      "pushedAt": "2026-11-26T07:45:14Z",
+      "updatedAt": "2026-11-23T16:22:05Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": false
@@ -1374,7 +1374,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-08-19T20:14:40Z",
-      "pushedAt": "2026-11-23T01:24:30Z",
+      "pushedAt": "2026-11-30T01:31:32Z",
       "updatedAt": "2026-10-29T11:31:52Z",
       "defaultBranch": "main",
       "pages": {
@@ -1396,7 +1396,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-12T03:18:06Z",
-      "pushedAt": "2026-11-23T00:06:13Z",
+      "pushedAt": "2026-11-27T00:18:28Z",
       "updatedAt": "2026-10-29T21:37:31Z",
       "defaultBranch": "main",
       "pages": {
@@ -1440,7 +1440,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-03T01:45:27Z",
-      "pushedAt": "2026-11-08T19:06:02Z",
+      "pushedAt": "2026-11-24T14:55:55Z",
       "updatedAt": "2026-10-29T11:32:02Z",
       "defaultBranch": "main",
       "pages": {
@@ -1547,7 +1547,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-12T02:24:01Z",
-      "pushedAt": "2026-11-15T22:05:05Z",
+      "pushedAt": "2026-11-26T21:57:49Z",
       "updatedAt": "2026-11-04T22:33:09Z",
       "defaultBranch": "main",
       "pages": {
@@ -1591,7 +1591,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-26T12:45:46Z",
-      "pushedAt": "2026-11-22T17:52:35Z",
+      "pushedAt": "2026-11-26T02:45:09Z",
       "updatedAt": "2026-11-20T01:06:01Z",
       "defaultBranch": "main",
       "pages": {
@@ -1635,7 +1635,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-17T06:13:54Z",
-      "pushedAt": "2026-11-22T17:43:27Z",
+      "pushedAt": "2026-11-28T13:08:33Z",
       "updatedAt": "2026-10-29T11:33:11Z",
       "defaultBranch": "main",
       "pages": {
@@ -1657,7 +1657,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-23T13:59:13Z",
-      "pushedAt": "2026-11-22T17:52:02Z",
+      "pushedAt": "2026-11-26T10:26:17Z",
       "updatedAt": "2026-11-10T02:37:37Z",
       "defaultBranch": "main",
       "pages": {
@@ -1698,7 +1698,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-01-01T21:16:34Z",
-      "pushedAt": "2026-11-23T00:01:30Z",
+      "pushedAt": "2026-11-28T13:04:47Z",
       "updatedAt": "2026-10-29T21:41:09Z",
       "defaultBranch": "main",
       "pages": {
@@ -1720,7 +1720,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-31T21:18:57Z",
-      "pushedAt": "2026-11-18T16:16:36Z",
+      "pushedAt": "2026-11-30T01:55:32Z",
       "updatedAt": "2026-11-08T11:57:56Z",
       "defaultBranch": "main",
       "pages": {
@@ -1912,7 +1912,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-08T21:49:20Z",
-      "pushedAt": "2026-11-19T18:01:13Z",
+      "pushedAt": "2026-11-29T18:46:01Z",
       "updatedAt": "2026-11-09T21:03:04Z",
       "defaultBranch": "main",
       "pages": {
@@ -2129,7 +2129,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-21T19:32:05Z",
-      "pushedAt": "2026-11-11T21:06:13Z",
+      "pushedAt": "2026-11-25T21:06:19Z",
       "updatedAt": "2026-10-30T12:56:59Z",
       "defaultBranch": "br_3.22.0-ohos-1.0.4",
       "pages": {
@@ -2137,6 +2137,28 @@
         "status": null,
         "url": "https://yyc-cube.github.io/YYC3-OpenHarmony/",
         "cname": ""
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Package-Ops",
+      "fullName": "YYC-Cube/YYC3-Package-Ops",
+      "description": "YYC³ 包管理域：全矩阵自有包唯一台账 + 版本锚定 + 发布治理（分离运维决策落地）",
+      "url": "https://github.com/YYC-Cube/YYC3-Package-Ops",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-11-22T17:27:02Z",
+      "pushedAt": "2026-11-30T05:28:06Z",
+      "updatedAt": "2026-11-29T09:35:46Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": true,
+        "status": null,
+        "url": "https://package.yyc3.vip/",
+        "cname": "package.yyc3.vip"
       }
     },
     {
@@ -2151,7 +2173,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-05T01:22:51Z",
-      "pushedAt": "2026-11-21T14:50:22Z",
+      "pushedAt": "2026-11-24T07:19:04Z",
       "updatedAt": "2026-11-05T01:26:14Z",
       "defaultBranch": "main",
       "pages": {
@@ -2195,7 +2217,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-06-02T22:38:57Z",
-      "pushedAt": "2026-11-13T14:07:39Z",
+      "pushedAt": "2026-11-24T15:24:54Z",
       "updatedAt": "2026-10-30T00:00:36Z",
       "defaultBranch": "main",
       "pages": {
