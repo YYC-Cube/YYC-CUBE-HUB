@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T14:00:39Z",
-  "previousGeneratedAt": "2026-11-23T13:16:03Z",
+  "generatedAt": "2026-12-07T13:51:46Z",
+  "previousGeneratedAt": "2026-11-30T14:00:39Z",
   "orgs": [
     "YYC-Cube",
     "YanYuCloudCube"
@@ -83,7 +83,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-11T04:50:31Z",
-      "pushedAt": "2026-11-23T13:16:04Z",
+      "pushedAt": "2026-11-30T14:00:40Z",
       "updatedAt": "2026-11-10T16:46:16Z",
       "defaultBranch": "main",
       "pages": {
@@ -105,7 +105,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-10T10:46:20Z",
-      "pushedAt": "2026-11-30T13:25:58Z",
+      "pushedAt": "2026-12-07T13:25:26Z",
       "updatedAt": "2026-11-01T22:10:48Z",
       "defaultBranch": "main",
       "pages": {
@@ -124,7 +124,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-06-02T22:21:44Z",
-      "pushedAt": "2026-11-28T13:04:32Z",
+      "pushedAt": "2026-11-30T23:50:51Z",
       "updatedAt": "2026-11-12T04:26:34Z",
       "defaultBranch": "main",
       "pages": {
@@ -187,7 +187,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-24T06:00:18Z",
-      "pushedAt": "2026-11-30T07:57:40Z",
+      "pushedAt": "2026-12-07T07:58:00Z",
       "updatedAt": "2026-10-29T11:32:11Z",
       "defaultBranch": "main",
       "pages": {
@@ -275,7 +275,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2025-10-25T21:54:20Z",
-      "pushedAt": "2026-11-30T13:45:18Z",
+      "pushedAt": "2026-12-07T01:25:05Z",
       "updatedAt": "2026-11-19T19:43:57Z",
       "defaultBranch": "main",
       "pages": {
@@ -404,7 +404,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-17T08:09:25Z",
-      "pushedAt": "2026-11-28T17:51:37Z",
+      "pushedAt": "2026-12-05T06:37:56Z",
       "updatedAt": "2026-11-17T10:27:58Z",
       "defaultBranch": "main",
       "pages": {
@@ -684,7 +684,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-08-18T15:58:32Z",
-      "pushedAt": "2026-11-22T20:33:39Z",
+      "pushedAt": "2026-12-06T20:07:22Z",
       "updatedAt": "2026-11-19T19:40:09Z",
       "defaultBranch": "main",
       "pages": {
@@ -750,7 +750,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-04T13:32:12Z",
-      "pushedAt": "2026-11-26T21:17:24Z",
+      "pushedAt": "2026-12-01T02:50:30Z",
       "updatedAt": "2026-10-29T21:33:41Z",
       "defaultBranch": "main",
       "pages": {
@@ -854,7 +854,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-03-26T10:52:40Z",
-      "pushedAt": "2026-11-23T21:15:04Z",
+      "pushedAt": "2026-12-02T02:44:15Z",
       "updatedAt": "2026-10-29T11:31:45Z",
       "defaultBranch": "main",
       "pages": {
@@ -876,7 +876,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-26T14:36:27Z",
-      "pushedAt": "2026-11-30T00:30:49Z",
+      "pushedAt": "2026-12-02T02:11:50Z",
       "updatedAt": "2026-10-29T11:31:57Z",
       "defaultBranch": "main",
       "pages": {
@@ -898,7 +898,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-24T06:17:03Z",
-      "pushedAt": "2026-11-28T13:05:09Z",
+      "pushedAt": "2026-12-05T00:59:49Z",
       "updatedAt": "2026-10-29T15:47:54Z",
       "defaultBranch": "main",
       "pages": {
@@ -917,7 +917,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-08-19T20:20:58Z",
-      "pushedAt": "2026-11-30T06:16:00Z",
+      "pushedAt": "2026-12-07T06:18:52Z",
       "updatedAt": "2026-11-17T00:13:52Z",
       "defaultBranch": "main",
       "pages": {
@@ -1059,7 +1059,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-02T19:17:48Z",
-      "pushedAt": "2026-11-29T10:26:05Z",
+      "pushedAt": "2026-12-07T08:29:37Z",
       "updatedAt": "2026-11-08T18:53:20Z",
       "defaultBranch": "main",
       "pages": {
@@ -1100,7 +1100,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2025-10-25T20:57:28Z",
-      "pushedAt": "2026-11-29T19:08:59Z",
+      "pushedAt": "2026-12-07T00:46:01Z",
       "updatedAt": "2026-11-10T16:19:47Z",
       "defaultBranch": "main",
       "pages": {
@@ -1166,7 +1166,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-29T15:42:08Z",
-      "pushedAt": "2026-11-28T14:00:50Z",
+      "pushedAt": "2026-12-05T02:32:02Z",
       "updatedAt": "2026-10-29T15:48:23Z",
       "defaultBranch": "main",
       "pages": {
@@ -1177,7 +1177,7 @@
       "org": "YYC-Cube",
       "name": "YYC3-DeepStack-Matrix",
       "fullName": "YYC-Cube/YYC3-DeepStack-Matrix",
-      "description": "YYC³ CloudPivot Intelli-Matrix — 言启象限·语枢未来｜四端一核·十二包同源·全链路质量门禁。pnpm Monorepo：React 19 + TS strict + Vite 8 + Electron 41，覆盖 AI Family 智能体矩阵/监控/运维/智慧酒店等八大业务域",
+      "description": "YYC³ CloudPivot Intelli-Matrix — 言启象限·语枢未来｜七端 · 十三包 · 服务一栈｜全链路质量门禁 G0-G7 · 依赖安全零告警｜pnpm Monorepo：React 19 + TS strict + Vite 8 + Electron 42 + Nest 11，覆盖 AI Family 智能体矩阵/监控/运维/智慧酒店/AI 音乐创作等业务域",
       "url": "https://github.com/YYC-Cube/YYC3-DeepStack-Matrix",
       "stars": 0,
       "forks": 0,
@@ -1185,8 +1185,8 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-15T00:14:33Z",
-      "pushedAt": "2026-11-30T01:54:55Z",
-      "updatedAt": "2026-11-08T11:57:40Z",
+      "pushedAt": "2026-12-05T08:44:42Z",
+      "updatedAt": "2026-12-04T07:24:56Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": false
@@ -1355,7 +1355,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-29T15:28:48Z",
-      "pushedAt": "2026-11-26T07:45:14Z",
+      "pushedAt": "2026-12-03T07:45:17Z",
       "updatedAt": "2026-11-23T16:22:05Z",
       "defaultBranch": "main",
       "pages": {
@@ -1374,7 +1374,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-08-19T20:14:40Z",
-      "pushedAt": "2026-11-30T01:31:32Z",
+      "pushedAt": "2026-12-07T01:30:56Z",
       "updatedAt": "2026-10-29T11:31:52Z",
       "defaultBranch": "main",
       "pages": {
@@ -1440,7 +1440,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-03T01:45:27Z",
-      "pushedAt": "2026-11-24T14:55:55Z",
+      "pushedAt": "2026-12-06T19:05:09Z",
       "updatedAt": "2026-10-29T11:32:02Z",
       "defaultBranch": "main",
       "pages": {
@@ -1503,7 +1503,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-01-28T10:01:05Z",
-      "pushedAt": "2026-11-19T19:02:04Z",
+      "pushedAt": "2026-12-03T05:20:18Z",
       "updatedAt": "2026-11-19T17:07:35Z",
       "defaultBranch": "main",
       "pages": {
@@ -1525,7 +1525,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-22T22:27:07Z",
-      "pushedAt": "2026-11-23T04:35:17Z",
+      "pushedAt": "2026-12-07T04:34:40Z",
       "updatedAt": "2026-11-11T08:17:50Z",
       "defaultBranch": "main",
       "pages": {
@@ -1547,7 +1547,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-12T02:24:01Z",
-      "pushedAt": "2026-11-26T21:57:49Z",
+      "pushedAt": "2026-12-01T18:48:13Z",
       "updatedAt": "2026-11-04T22:33:09Z",
       "defaultBranch": "main",
       "pages": {
@@ -1635,7 +1635,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-17T06:13:54Z",
-      "pushedAt": "2026-11-28T13:08:33Z",
+      "pushedAt": "2026-12-02T14:30:39Z",
       "updatedAt": "2026-10-29T11:33:11Z",
       "defaultBranch": "main",
       "pages": {
@@ -1657,7 +1657,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-23T13:59:13Z",
-      "pushedAt": "2026-11-26T10:26:17Z",
+      "pushedAt": "2026-12-05T18:14:22Z",
       "updatedAt": "2026-11-10T02:37:37Z",
       "defaultBranch": "main",
       "pages": {
@@ -1698,7 +1698,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-01-01T21:16:34Z",
-      "pushedAt": "2026-11-28T13:04:47Z",
+      "pushedAt": "2026-12-05T00:25:25Z",
       "updatedAt": "2026-10-29T21:41:09Z",
       "defaultBranch": "main",
       "pages": {
@@ -1720,7 +1720,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-31T21:18:57Z",
-      "pushedAt": "2026-11-30T01:55:32Z",
+      "pushedAt": "2026-12-04T05:26:41Z",
       "updatedAt": "2026-11-08T11:57:56Z",
       "defaultBranch": "main",
       "pages": {
@@ -1934,7 +1934,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-05-26T10:16:28Z",
-      "pushedAt": "2026-11-02T06:15:27Z",
+      "pushedAt": "2026-12-01T08:24:12Z",
       "updatedAt": "2026-11-02T06:15:31Z",
       "defaultBranch": "main",
       "pages": {
@@ -1956,7 +1956,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-05-26T10:02:32Z",
-      "pushedAt": "2026-11-02T05:04:21Z",
+      "pushedAt": "2026-12-03T02:26:13Z",
       "updatedAt": "2026-11-02T05:04:23Z",
       "defaultBranch": "main",
       "pages": {
@@ -2085,7 +2085,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-05-05T18:15:46Z",
-      "pushedAt": "2026-11-22T18:10:16Z",
+      "pushedAt": "2026-12-06T18:05:16Z",
       "updatedAt": "2026-10-29T11:32:06Z",
       "defaultBranch": "main",
       "pages": {
@@ -2129,7 +2129,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-21T19:32:05Z",
-      "pushedAt": "2026-11-25T21:06:19Z",
+      "pushedAt": "2026-12-03T02:56:52Z",
       "updatedAt": "2026-10-30T12:56:59Z",
       "defaultBranch": "br_3.22.0-ohos-1.0.4",
       "pages": {
@@ -2151,7 +2151,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-22T17:27:02Z",
-      "pushedAt": "2026-11-30T05:28:06Z",
+      "pushedAt": "2026-12-05T12:56:21Z",
       "updatedAt": "2026-11-29T09:35:46Z",
       "defaultBranch": "main",
       "pages": {
@@ -2195,7 +2195,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-29T11:22:46Z",
-      "pushedAt": "2026-11-19T00:55:38Z",
+      "pushedAt": "2026-12-03T03:19:38Z",
       "updatedAt": "2026-11-12T06:59:53Z",
       "defaultBranch": "main",
       "pages": {

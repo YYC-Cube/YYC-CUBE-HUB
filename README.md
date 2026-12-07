@@ -2,14 +2,14 @@
 
 双组织（[YYC-Cube](https://github.com/YYC-Cube) / [YanYuCloudCube](https://github.com/YanYuCloudCube)）全部仓库的自动清点看板。
 
-- 清点时间：2026-11-30T14:00:39Z（UTC）
+- 清点时间：2026-12-07T13:51:46Z（UTC）
 - 仓库总数：125（YYC-Cube 119 + YanYuCloudCube 6）
 - 数据来源：GitHub REST API（`scripts/inventory.py`，每周一 03:23 UTC 自动运行，可手动触发）
 - 明细数据：[`data/repos.json`](data/repos.json)（stars / forks / 更新时间 / Pages 状态 / 归档标记）
 
 ## 变更摘要（对照上次清点）
 
-- **新增**（1）：YYC-Cube/YYC3-Package-Ops
+- 无变更
 
 ## 仓库总览
 
@@ -18,22 +18,22 @@
 | [NVIDIA-DGX-Workbench](https://github.com/YYC-Cube/NVIDIA-DGX-Workbench) | YYC-Cube | 0 | HTML | 2026-10-11 | [nvidia-workbench.yyc3.vip](https://nvidia-workbench.yyc3.vip/) |  |
 | [YanYuCloud](https://github.com/YYC-Cube/YanYuCloud) | YYC-Cube | 0 | — | 2026-10-29 | — |  |
 | [YanYuCloudCube](https://github.com/YYC-Cube/YanYuCloudCube) | YYC-Cube | 1 | Shell | 2026-10-29 | — |  |
-| [YYC-CUBE-HUB](https://github.com/YYC-Cube/YYC-CUBE-HUB) | YYC-Cube | 0 | Python | 2026-11-23 | [docs.yyc3.vip](http://docs.yyc3.vip/) |  |
-| [YYC3-0379-World](https://github.com/YYC-Cube/YYC3-0379-World) | YYC-Cube | 0 | Python | 2026-11-30 | — |  |
-| [YYC3-Administration](https://github.com/YYC-Cube/YYC3-Administration) | YYC-Cube | 4 | TypeScript | 2026-11-28 | [admin.yyc3.vip](https://admin.yyc3.vip/) |  |
+| [YYC-CUBE-HUB](https://github.com/YYC-Cube/YYC-CUBE-HUB) | YYC-Cube | 0 | Python | 2026-11-30 | [docs.yyc3.vip](http://docs.yyc3.vip/) |  |
+| [YYC3-0379-World](https://github.com/YYC-Cube/YYC3-0379-World) | YYC-Cube | 0 | Python | 2026-12-07 | — |  |
+| [YYC3-Administration](https://github.com/YYC-Cube/YYC3-Administration) | YYC-Cube | 4 | TypeScript | 2026-11-30 | [admin.yyc3.vip](https://admin.yyc3.vip/) |  |
 | [YYC3-Agent-Builder](https://github.com/YYC-Cube/YYC3-Agent-Builder) | YYC-Cube | 0 | TypeScript | 2026-11-26 | [agent.yyc3.vip](https://agent.yyc3.vip/) |  |
 | [YYC3-Agent-Core](https://github.com/YYC-Cube/YYC3-Agent-Core) | YYC-Cube | 1 | Python | 2026-11-29 | — |  |
-| [YYC3-AI-Agent-Archive](https://github.com/YYC-Cube/YYC3-AI-Agent-Archive) | YYC-Cube | 2 | TypeScript | 2026-11-30 | [ai-agent.yyc3.vip](https://ai-agent.yyc3.vip/) |  |
+| [YYC3-AI-Agent-Archive](https://github.com/YYC-Cube/YYC3-AI-Agent-Archive) | YYC-Cube | 2 | TypeScript | 2026-12-07 | [ai-agent.yyc3.vip](https://ai-agent.yyc3.vip/) |  |
 | [YYC3-AI-Agent-Landing-Page](https://github.com/YYC-Cube/YYC3-AI-Agent-Landing-Page) | YYC-Cube | 1 | TypeScript | 2026-10-24 | [ai-landing.yyc3.top](https://ai-landing.yyc3.top/) |  |
 | [YYC3-AI-Aisistant](https://github.com/YYC-Cube/YYC3-AI-Aisistant) | YYC-Cube | 0 | TypeScript | 2026-11-26 | [ai-assis.yyc3.top](https://ai-assis.yyc3.top/) |  |
 | [YYC3-AI-API-Token-Console](https://github.com/YYC-Cube/YYC3-AI-API-Token-Console) | YYC-Cube | 0 | TypeScript | 2026-11-09 | [token.yyc3.vip](https://token.yyc3.vip/) |  |
-| [YYC3-AI-Call](https://github.com/YYC-Cube/YYC3-AI-Call) | YYC-Cube | 2 | TypeScript | 2026-11-30 | [ai-call.yyc3.vip](https://ai-call.yyc3.vip/) |  |
+| [YYC3-AI-Call](https://github.com/YYC-Cube/YYC3-AI-Call) | YYC-Cube | 2 | TypeScript | 2026-12-07 | [ai-call.yyc3.vip](https://ai-call.yyc3.vip/) |  |
 | [YYC3-AI-Center](https://github.com/YYC-Cube/YYC3-AI-Center) | YYC-Cube | 0 | TypeScript | 2026-10-29 | — |  |
 | [YYC3-AI-Code](https://github.com/YYC-Cube/YYC3-AI-Code) | YYC-Cube | 1 | TypeScript | 2026-10-29 | [code.yyc3.top](https://code.yyc3.top/) |  |
 | [YYC3-AI-Code-FAmily](https://github.com/YYC-Cube/YYC3-AI-Code-FAmily) | YYC-Cube | 1 | TypeScript | 2026-10-29 | [ai-family.yyc3.top](https://ai-family.yyc3.top/) |  |
 | [YYC3-AI-DEV](https://github.com/YYC-Cube/YYC3-AI-DEV) | YYC-Cube | 0 | TypeScript | 2026-11-11 | [dev.yyc3.vip](https://dev.yyc3.vip/) |  |
 | [YYC3-AI-Family](https://github.com/YYC-Cube/YYC3-AI-Family) | YYC-Cube | 0 | TypeScript | 2026-09-26 | [family-ai.yyc3.top](https://family-ai.yyc3.top/) |  |
-| [YYC3-AI-Family-Agent-HUB](https://github.com/YYC-Cube/YYC3-AI-Family-Agent-HUB) | YYC-Cube | 0 | TypeScript | 2026-11-28 | [matrix.yyc3.vip](https://matrix.yyc3.vip/) |  |
+| [YYC3-AI-Family-Agent-HUB](https://github.com/YYC-Cube/YYC3-AI-Family-Agent-HUB) | YYC-Cube | 0 | TypeScript | 2026-12-05 | [matrix.yyc3.vip](https://matrix.yyc3.vip/) |  |
 | [YYC3-AI-Family-Agents](https://github.com/YYC-Cube/YYC3-AI-Family-Agents) | YYC-Cube | 1 | TypeScript | 2026-11-26 | — |  |
 | [YYC3-AI-Family-API-Console](https://github.com/YYC-Cube/YYC3-AI-Family-API-Console) | YYC-Cube | 0 | TypeScript | 2026-10-29 | [token.yyc3.top](https://token.yyc3.top/) |  |
 | [YYC3-AI-Family-Comic-Drama](https://github.com/YYC-Cube/YYC3-AI-Family-Comic-Drama) | YYC-Cube | 5 | Python | 2026-10-29 | [agent.yyc3.top](https://agent.yyc3.top/) |  |
@@ -46,31 +46,31 @@
 | [YYC3-Animation-Robot](https://github.com/YYC-Cube/YYC3-Animation-Robot) | YYC-Cube | 0 | TypeScript | 2026-10-29 | [robot.yyc3.top](http://robot.yyc3.top/) |  |
 | [YYC3-Auraflow](https://github.com/YYC-Cube/YYC3-Auraflow) | YYC-Cube | 0 | TypeScript | 2026-11-26 | [aureflow.yyc3.top](https://aureflow.yyc3.top/) |  |
 | [YYC3-Baby-MoChen](https://github.com/YYC-Cube/YYC3-Baby-MoChen) | YYC-Cube | 0 | JavaScript | 2026-10-22 | [mc.yyc3.vip](https://mc.yyc3.vip/) |  |
-| [YYC3-Baby-MoYu](https://github.com/YYC-Cube/YYC3-Baby-MoYu) | YYC-Cube | 0 | TypeScript | 2026-11-22 | [baby.yyc3.vip](https://baby.yyc3.vip/) |  |
+| [YYC3-Baby-MoYu](https://github.com/YYC-Cube/YYC3-Baby-MoYu) | YYC-Cube | 0 | TypeScript | 2026-12-06 | [baby.yyc3.vip](https://baby.yyc3.vip/) |  |
 | [YYC3-Borderless-Holographic-AI-Nexus](https://github.com/YYC-Cube/YYC3-Borderless-Holographic-AI-Nexus) | YYC-Cube | 1 | TypeScript | 2026-11-04 | [zero.yyc3.top](https://zero.yyc3.top/) |  |
 | [YYC3-Bot](https://github.com/YYC-Cube/YYC3-Bot) | YYC-Cube | 0 | TypeScript | 2026-10-29 | [data-nexus.yyc3.top](https://data-nexus.yyc3.top/) |  |
-| [YYC3-Brain-Compute-System](https://github.com/YYC-Cube/YYC3-Brain-Compute-System) | YYC-Cube | 0 | TypeScript | 2026-11-26 | [brain.yyc3.vip](https://brain.yyc3.vip/) |  |
+| [YYC3-Brain-Compute-System](https://github.com/YYC-Cube/YYC3-Brain-Compute-System) | YYC-Cube | 0 | TypeScript | 2026-12-01 | [brain.yyc3.vip](https://brain.yyc3.vip/) |  |
 | [YYC3-Business-Management-System](https://github.com/YYC-Cube/YYC3-Business-Management-System) | YYC-Cube | 1 | TypeScript | 2026-10-29 | [management.yyc3.top](https://management.yyc3.top/) |  |
 | [YYC3-Catering-Platform](https://github.com/YYC-Cube/YYC3-Catering-Platform) | YYC-Cube | 1 | TypeScript | 2026-10-29 | [cater.yyc3.vip](https://cater.yyc3.vip/) |  |
 | [YYC3-Claude-Code](https://github.com/YYC-Cube/YYC3-Claude-Code) | YYC-Cube | 0 | Shell | 2026-10-29 | — |  |
 | [YYC3-CLI](https://github.com/YYC-Cube/YYC3-CLI) | YYC-Cube | 0 | Shell | 2026-11-29 | — |  |
-| [YYC3-Cloud-Intelli-Matrix](https://github.com/YYC-Cube/YYC3-Cloud-Intelli-Matrix) | YYC-Cube | 0 | TypeScript | 2026-11-23 | [matrix.yyc3.top](https://matrix.yyc3.top/) |  |
-| [YYC3-CloudPivot-Intelli-Matrix](https://github.com/YYC-Cube/YYC3-CloudPivot-Intelli-Matrix) | YYC-Cube | 0 | TypeScript | 2026-11-30 | [pivot.yyc3.top](https://pivot.yyc3.top/) |  |
-| [YYC3-CloudPivot-Intelli-Matrix-Dev](https://github.com/YYC-Cube/YYC3-CloudPivot-Intelli-Matrix-Dev) | YYC-Cube | 0 | TypeScript | 2026-11-28 | — |  |
-| [YYC3-CloudPivot-Matrix-Ops](https://github.com/YYC-Cube/YYC3-CloudPivot-Matrix-Ops) | YYC-Cube | 0 | TypeScript | 2026-11-30 | [ops.yyc3.vip](http://ops.yyc3.vip/) |  |
+| [YYC3-Cloud-Intelli-Matrix](https://github.com/YYC-Cube/YYC3-Cloud-Intelli-Matrix) | YYC-Cube | 0 | TypeScript | 2026-12-02 | [matrix.yyc3.top](https://matrix.yyc3.top/) |  |
+| [YYC3-CloudPivot-Intelli-Matrix](https://github.com/YYC-Cube/YYC3-CloudPivot-Intelli-Matrix) | YYC-Cube | 0 | TypeScript | 2026-12-02 | [pivot.yyc3.top](https://pivot.yyc3.top/) |  |
+| [YYC3-CloudPivot-Intelli-Matrix-Dev](https://github.com/YYC-Cube/YYC3-CloudPivot-Intelli-Matrix-Dev) | YYC-Cube | 0 | TypeScript | 2026-12-05 | — |  |
+| [YYC3-CloudPivot-Matrix-Ops](https://github.com/YYC-Cube/YYC3-CloudPivot-Matrix-Ops) | YYC-Cube | 0 | TypeScript | 2026-12-07 | [ops.yyc3.vip](http://ops.yyc3.vip/) |  |
 | [YYC3-Club-Ops](https://github.com/YYC-Cube/YYC3-Club-Ops) | YYC-Cube | 0 | TypeScript | 2026-11-17 | [club.yyc3.top](https://club.yyc3.top/) |  |
 | [YYC3-Clube-Management-System](https://github.com/YYC-Cube/YYC3-Clube-Management-System) | YYC-Cube | 0 | HTML | 2026-11-11 | [clube.yyc3.top](https://clube.yyc3.top/) |  |
 | [YYC3-Comic-0379-world](https://github.com/YYC-Cube/YYC3-Comic-0379-world) | YYC-Cube | 0 | Python | 2026-10-29 | — |  |
 | [YYC3-Comic-ai-agent-archive](https://github.com/YYC-Cube/YYC3-Comic-ai-agent-archive) | YYC-Cube | 0 | TypeScript | 2026-10-29 | — |  |
 | [YYC3-Comic-ai-manju-studio](https://github.com/YYC-Cube/YYC3-Comic-ai-manju-studio) | YYC-Cube | 0 | TypeScript | 2026-10-29 | — |  |
 | [YYC3-Comic-minimax-h3](https://github.com/YYC-Cube/YYC3-Comic-minimax-h3) | YYC-Cube | 0 | Python | 2026-10-29 | — |  |
-| [YYC3-Component-Library](https://github.com/YYC-Cube/YYC3-Component-Library) | YYC-Cube | 0 | TypeScript | 2026-11-29 | — |  |
+| [YYC3-Component-Library](https://github.com/YYC-Cube/YYC3-Component-Library) | YYC-Cube | 0 | TypeScript | 2026-12-07 | — |  |
 | [YYC3-Customer-Care-Cente](https://github.com/YYC-Cube/YYC3-Customer-Care-Cente) | YYC-Cube | 0 | TypeScript | 2026-11-18 | [ccc.yyc3.top](https://ccc.yyc3.top/) |  |
-| [YYC3-Customer-Care-Center](https://github.com/YYC-Cube/YYC3-Customer-Care-Center) | YYC-Cube | 0 | TypeScript | 2026-11-29 | [ccc.yyc3.vip](https://ccc.yyc3.vip/) |  |
+| [YYC3-Customer-Care-Center](https://github.com/YYC-Cube/YYC3-Customer-Care-Center) | YYC-Cube | 0 | TypeScript | 2026-12-07 | [ccc.yyc3.vip](https://ccc.yyc3.vip/) |  |
 | [YYC3-D-MusAI](https://github.com/YYC-Cube/YYC3-D-MusAI) | YYC-Cube | 0 | HTML | 2026-11-04 | [d-music.yyc3.top](https://d-music.yyc3.top/) |  |
 | [YYC3-Data-Dashboard-Design](https://github.com/YYC-Cube/YYC3-Data-Dashboard-Design) | YYC-Cube | 0 | TypeScript | 2026-10-29 | [dashboard.yyc3.top](https://dashboard.yyc3.top/) |  |
-| [YYC3-DataNexus](https://github.com/YYC-Cube/YYC3-DataNexus) | YYC-Cube | 0 | TypeScript | 2026-11-28 | — |  |
-| [YYC3-DeepStack-Matrix](https://github.com/YYC-Cube/YYC3-DeepStack-Matrix) | YYC-Cube | 0 | TypeScript | 2026-11-30 | — |  |
+| [YYC3-DataNexus](https://github.com/YYC-Cube/YYC3-DataNexus) | YYC-Cube | 0 | TypeScript | 2026-12-05 | — |  |
+| [YYC3-DeepStack-Matrix](https://github.com/YYC-Cube/YYC3-DeepStack-Matrix) | YYC-Cube | 0 | TypeScript | 2026-12-05 | — |  |
 | [YYC3-Dong-MusAI](https://github.com/YYC-Cube/YYC3-Dong-MusAI) | YYC-Cube | 0 | JavaScript | 2026-11-23 | [music.yyc3.fun](http://music.yyc3.fun/) |  |
 | [YYC3-Dynasty](https://github.com/YYC-Cube/YYC3-Dynasty) | YYC-Cube | 0 | TypeScript | 2026-11-21 | [dynasty.yyc3.fun](https://dynasty.yyc3.fun/) |  |
 | [YYC3-Dynasty-Design-Delivery](https://github.com/YYC-Cube/YYC3-Dynasty-Design-Delivery) | YYC-Cube | 0 | TypeScript | 2026-11-22 | [dynasty.yyc3.top](https://dynasty.yyc3.top/) |  |
@@ -78,24 +78,24 @@
 | [YYC3-Easy-Table-Converter](https://github.com/YYC-Cube/YYC3-Easy-Table-Converter) | YYC-Cube | 0 | TypeScript | 2026-10-29 | [table.yyc3.top](https://table.yyc3.top/) |  |
 | [YYC3-Edu-Basic](https://github.com/YYC-Cube/YYC3-Edu-Basic) | YYC-Cube | 1 | TypeScript | 2026-11-23 | — |  |
 | [YYC3-Enterprise-Management-System](https://github.com/YYC-Cube/YYC3-Enterprise-Management-System) | YYC-Cube | 1 | TypeScript | 2026-10-16 | [ems.yyc3.vip](https://ems.yyc3.vip/) |  |
-| [YYC3-Family-AI-Agents](https://github.com/YYC-Cube/YYC3-Family-AI-Agents) | YYC-Cube | 1 | Python | 2026-11-26 | — |  |
-| [YYC3-Family-IDE-Matrix](https://github.com/YYC-Cube/YYC3-Family-IDE-Matrix) | YYC-Cube | 0 | TypeScript | 2026-11-30 | [ide.yyc3.top](https://ide.yyc3.top/) |  |
+| [YYC3-Family-AI-Agents](https://github.com/YYC-Cube/YYC3-Family-AI-Agents) | YYC-Cube | 1 | Python | 2026-12-03 | — |  |
+| [YYC3-Family-IDE-Matrix](https://github.com/YYC-Cube/YYC3-Family-IDE-Matrix) | YYC-Cube | 0 | TypeScript | 2026-12-07 | [ide.yyc3.top](https://ide.yyc3.top/) |  |
 | [YYC3-Family-PAI-Cube](https://github.com/YYC-Cube/YYC3-Family-PAI-Cube) | YYC-Cube | 0 | TypeScript | 2026-11-27 | [family.yyc3.vip](https://family.yyc3.vip/) |  |
 | [YYC3-Financial-Dashboard](https://github.com/YYC-Cube/YYC3-Financial-Dashboard) | YYC-Cube | 0 | TypeScript | 2026-11-21 | [fd.yyc3.top](https://fd.yyc3.top/) |  |
-| [YYC3-Financial-Quantitative-Trading-System](https://github.com/YYC-Cube/YYC3-Financial-Quantitative-Trading-System) | YYC-Cube | 2 | TypeScript | 2026-11-24 | [trading.yyc3.vip](https://trading.yyc3.vip/) |  |
+| [YYC3-Financial-Quantitative-Trading-System](https://github.com/YYC-Cube/YYC3-Financial-Quantitative-Trading-System) | YYC-Cube | 2 | TypeScript | 2026-12-06 | [trading.yyc3.vip](https://trading.yyc3.vip/) |  |
 | [YYC3-Futuristic-Dashboard](https://github.com/YYC-Cube/YYC3-Futuristic-Dashboard) | YYC-Cube | 0 | TypeScript | 2026-11-02 | [futuristic.yyc3.top](https://futuristic.yyc3.top/) | ✅ |
 | [YYC3-Growth-Guardian-System](https://github.com/YYC-Cube/YYC3-Growth-Guardian-System) | YYC-Cube | 0 | TypeScript | 2026-11-19 | — | ✅ |
-| [YYC3-HaiLan-Pro](https://github.com/YYC-Cube/YYC3-HaiLan-Pro) | YYC-Cube | 0 | TypeScript | 2026-11-19 | [hailan.yyc3.top](https://hailan.yyc3.top/) |  |
-| [YYC3-Hermes-Agent](https://github.com/YYC-Cube/YYC3-Hermes-Agent) | YYC-Cube | 0 | Python | 2026-11-23 | [h-agent.yyc3.vip](https://h-agent.yyc3.vip/) |  |
-| [YYC3-i18n-Core](https://github.com/YYC-Cube/YYC3-i18n-Core) | YYC-Cube | 0 | TypeScript | 2026-11-26 | [i18n.yyc3.vip](https://i18n.yyc3.vip/) |  |
+| [YYC3-HaiLan-Pro](https://github.com/YYC-Cube/YYC3-HaiLan-Pro) | YYC-Cube | 0 | TypeScript | 2026-12-03 | [hailan.yyc3.top](https://hailan.yyc3.top/) |  |
+| [YYC3-Hermes-Agent](https://github.com/YYC-Cube/YYC3-Hermes-Agent) | YYC-Cube | 0 | Python | 2026-12-07 | [h-agent.yyc3.vip](https://h-agent.yyc3.vip/) |  |
+| [YYC3-i18n-Core](https://github.com/YYC-Cube/YYC3-i18n-Core) | YYC-Cube | 0 | TypeScript | 2026-12-01 | [i18n.yyc3.vip](https://i18n.yyc3.vip/) |  |
 | [YYC3-Industrial-Mechanical](https://github.com/YYC-Cube/YYC3-Industrial-Mechanical) | YYC-Cube | 0 | TypeScript | 2026-11-09 | [im.yyc3.top](https://im.yyc3.top/) |  |
 | [YYC3-Infinite-Gallery](https://github.com/YYC-Cube/YYC3-Infinite-Gallery) | YYC-Cube | 0 | TypeScript | 2026-11-26 | [gallery.yyc3.top](https://gallery.yyc3.top/) |  |
 | [YYC3-Intelligent-Education-Platform](https://github.com/YYC-Cube/YYC3-Intelligent-Education-Platform) | YYC-Cube | 0 | TypeScript | 2026-11-04 | [learning-ai.yyc3.top](https://learning-ai.yyc3.top/) |  |
-| [YYC3-Intelligent-Hub-System](https://github.com/YYC-Cube/YYC3-Intelligent-Hub-System) | YYC-Cube | 0 | TypeScript | 2026-11-28 | [nexus.yyc3.vip](https://nexus.yyc3.vip/) |  |
-| [YYC3-Knowledge-Base](https://github.com/YYC-Cube/YYC3-Knowledge-Base) | YYC-Cube | 1 | — | 2026-11-26 | [kb.yyc3.top](https://kb.yyc3.top/) |  |
+| [YYC3-Intelligent-Hub-System](https://github.com/YYC-Cube/YYC3-Intelligent-Hub-System) | YYC-Cube | 0 | TypeScript | 2026-12-02 | [nexus.yyc3.vip](https://nexus.yyc3.vip/) |  |
+| [YYC3-Knowledge-Base](https://github.com/YYC-Cube/YYC3-Knowledge-Base) | YYC-Cube | 1 | — | 2026-12-05 | [kb.yyc3.top](https://kb.yyc3.top/) |  |
 | [YYC3-KTransformers](https://github.com/YYC-Cube/YYC3-KTransformers) | YYC-Cube | 0 | Python | 2026-10-29 | — |  |
-| [YYC3-Learning-Platform](https://github.com/YYC-Cube/YYC3-Learning-Platform) | YYC-Cube | 1 | TypeScript | 2026-11-28 | [learning.yyc3.top](https://learning.yyc3.top/) |  |
-| [YYC3-LeisureManage](https://github.com/YYC-Cube/YYC3-LeisureManage) | YYC-Cube | 0 | Shell | 2026-11-30 | [lm.yyc3.vip](https://lm.yyc3.vip/) |  |
+| [YYC3-Learning-Platform](https://github.com/YYC-Cube/YYC3-Learning-Platform) | YYC-Cube | 1 | TypeScript | 2026-12-05 | [learning.yyc3.top](https://learning.yyc3.top/) |  |
+| [YYC3-LeisureManage](https://github.com/YYC-Cube/YYC3-LeisureManage) | YYC-Cube | 0 | Shell | 2026-12-04 | [lm.yyc3.vip](https://lm.yyc3.vip/) |  |
 | [YYC3-Management](https://github.com/YYC-Cube/YYC3-Management) | YYC-Cube | 0 | TypeScript | 2026-09-26 | [management.yyc3.vip](https://management.yyc3.vip/) |  |
 | [YYC3-Management-Sharing-Center](https://github.com/YYC-Cube/YYC3-Management-Sharing-Center) | YYC-Cube | 0 | TypeScript | 2026-11-21 | — |  |
 | [YYC3-Medical](https://github.com/YYC-Cube/YYC3-Medical) | YYC-Cube | 0 | TypeScript | 2026-10-09 | [medical.yyc3.vip](https://medical.yyc3.vip/) |  |
@@ -105,19 +105,19 @@
 | [YYC3-MiniMax-H3](https://github.com/YYC-Cube/YYC3-MiniMax-H3) | YYC-Cube | 1 | Python | 2026-10-29 | [h3.yyc3.top](https://h3.yyc3.top/) |  |
 | [YYC3-MovAISys](https://github.com/YYC-Cube/YYC3-MovAISys) | YYC-Cube | 0 | TypeScript | 2026-10-29 | — |  |
 | [YYC3-MusAI](https://github.com/YYC-Cube/YYC3-MusAI) | YYC-Cube | 0 | TypeScript | 2026-11-29 | [musai.yyc3.vip](https://musai.yyc3.vip/) |  |
-| [YYC3-Music-AI](https://github.com/YYC-Cube/YYC3-Music-AI) | YYC-Cube | 0 | TypeScript | 2026-11-02 | [music-ai.yyc3.top](https://music-ai.yyc3.top/) |  |
-| [YYC3-Music-Player](https://github.com/YYC-Cube/YYC3-Music-Player) | YYC-Cube | 0 | TypeScript | 2026-11-02 | [music.yyc3.top](https://music.yyc3.top/) |  |
+| [YYC3-Music-AI](https://github.com/YYC-Cube/YYC3-Music-AI) | YYC-Cube | 0 | TypeScript | 2026-12-01 | [music-ai.yyc3.top](https://music-ai.yyc3.top/) |  |
+| [YYC3-Music-Player](https://github.com/YYC-Cube/YYC3-Music-Player) | YYC-Cube | 0 | TypeScript | 2026-12-03 | [music.yyc3.top](https://music.yyc3.top/) |  |
 | [YYC3-NAS-ECS](https://github.com/YYC-Cube/YYC3-NAS-ECS) | YYC-Cube | 1 | TypeScript | 2026-11-02 | [cloud.yyc3.top](https://cloud.yyc3.top/) |  |
 | [YYC3-Nebula-OS](https://github.com/YYC-Cube/YYC3-Nebula-OS) | YYC-Cube | 0 | TypeScript | 2026-11-07 | — |  |
 | [YYC3-NemoClaw](https://github.com/YYC-Cube/YYC3-NemoClaw) | YYC-Cube | 1 | TypeScript | 2026-11-21 | [claw.yyc3.vip](https://claw.yyc3.vip/) |  |
 | [YYC3-Nexus](https://github.com/YYC-Cube/YYC3-Nexus) | YYC-Cube | 0 | TypeScript | 2026-07-10 | [nexus.yyc3.top](https://nexus.yyc3.top/) |  |
 | [YYC3-Nexus-AI](https://github.com/YYC-Cube/YYC3-Nexus-AI) | YYC-Cube | 0 | TypeScript | 2026-10-29 | [nexus-ai.yyc3.top](http://nexus-ai.yyc3.top/) |  |
-| [YYC3-Nexus-Portal](https://github.com/YYC-Cube/YYC3-Nexus-Portal) | YYC-Cube | 0 | TypeScript | 2026-11-22 | [portal.yyc3.top](https://portal.yyc3.top/) |  |
+| [YYC3-Nexus-Portal](https://github.com/YYC-Cube/YYC3-Nexus-Portal) | YYC-Cube | 0 | TypeScript | 2026-12-06 | [portal.yyc3.top](https://portal.yyc3.top/) |  |
 | [YYC3-Novamind](https://github.com/YYC-Cube/YYC3-Novamind) | YYC-Cube | 0 | TypeScript | 2026-10-29 | [zy.yyc3.top](https://zy.yyc3.top/) |  |
-| [YYC3-OpenHarmony](https://github.com/YYC-Cube/YYC3-OpenHarmony) | YYC-Cube | 0 | Dart | 2026-11-25 | [github.io](https://yyc-cube.github.io/YYC3-OpenHarmony/) |  |
-| [YYC3-Package-Ops](https://github.com/YYC-Cube/YYC3-Package-Ops) | YYC-Cube | 0 | JavaScript | 2026-11-30 | [package.yyc3.vip](https://package.yyc3.vip/) |  |
+| [YYC3-OpenHarmony](https://github.com/YYC-Cube/YYC3-OpenHarmony) | YYC-Cube | 0 | Dart | 2026-12-03 | [github.io](https://yyc-cube.github.io/YYC3-OpenHarmony/) |  |
+| [YYC3-Package-Ops](https://github.com/YYC-Cube/YYC3-Package-Ops) | YYC-Cube | 0 | JavaScript | 2026-12-05 | [package.yyc3.vip](https://package.yyc3.vip/) |  |
 | [YYC3-Pai](https://github.com/YYC-Cube/YYC3-Pai) | YYC-Cube | 0 | Python | 2026-11-24 | [pai.yyc3.top](http://pai.yyc3.top/) |  |
-| [YYC3-PAI-AI](https://github.com/YYC-Cube/YYC3-PAI-AI) | YYC-Cube | 0 | TypeScript | 2026-11-19 | [pai.yyc3.vip](https://pai.yyc3.vip/) |  |
+| [YYC3-PAI-AI](https://github.com/YYC-Cube/YYC3-PAI-AI) | YYC-Cube | 0 | TypeScript | 2026-12-03 | [pai.yyc3.vip](https://pai.yyc3.vip/) |  |
 | [YYC3-Pai-Platform](https://github.com/YYC-Cube/YYC3-Pai-Platform) | YYC-Cube | 1 | Python | 2026-11-24 | [pai-ai.yyc3.vip](https://pai-ai.yyc3.vip/) |  |
 | [YYC3-PortAISys](https://github.com/YYC-Cube/YYC3-PortAISys) | YYC-Cube | 0 | TypeScript | 2026-10-24 | [portable.yyc3.top](https://portable.yyc3.top/) |  |
 | [YYC3-Portfolio](https://github.com/YYC-Cube/YYC3-Portfolio) | YYC-Cube | 0 | TypeScript | 2026-10-29 | [design.yyc3.top](https://design.yyc3.top/) |  |
